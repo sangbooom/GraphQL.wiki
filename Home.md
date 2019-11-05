@@ -2,8 +2,6 @@
 
 ## 강의계획서
 
-### 담당 교수 정보
-
 ### 교과목 정보
    
 * **수업목표**
@@ -28,7 +26,6 @@
 💯 Get the Code: 👍 
 
 `git clone https://github.com/Microsoft/calculator.git`
-
 
 ***
 
