@@ -5,8 +5,6 @@
 ### 담당 교수 정보
 
 ### 교과목 정보
-  
-* **과목구분**
    
 * **수업목표**
           
@@ -14,13 +12,10 @@
           
 1. Large scale SW project에 대해 개발을 수행하는 경험을 가진다.
    
-* **선수과목**
-   
 * **교재**
           _오픈소스 기여를 위한 안내서_
 
 ![](http://image.yes24.com/Goods/70806758/100x0)
-
 
 
 ***
@@ -36,9 +31,6 @@
 
 
 ***
-
-
-
 
 > There are only two kinds of languages: the ones people complain about and the ones nobody uses.
 > (세상엔 두 종류의 언어가 있다. 사람들이 불평하는 언어와 아무도 안 쓰는 언어.)
